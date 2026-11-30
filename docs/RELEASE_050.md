@@ -4,6 +4,23 @@ Jack approved this takeover on 16 October 2026: "Yes, do it and tell Harry".
 Codex 43 prepared the source and this runbook. No PR merge, tag, workflow dispatch,
 release creation, publication, deployment or printer action was performed.
 
+## Readiness hold, 16 October 2026 (Codex 48)
+
+The sequence below is a historical proposal and must not be executed as written.
+During this investigation, upstream main advanced to `ed35130d5aaa8f8226c48604cb5a0ccd3497023b`.
+The existing `v0.5.0` tag points to that commit. The
+[0.5.0 release](https://github.com/Muon-3D/muon3d-slicer-engine/releases/tag/v0.5.0)
+was published at 12:15:41 UTC on 16 October, without PR #4 or #5.
+That release already uses protocol 2.3 for support avoidance and path-conflict details.
+
+Both draft PRs conflict with this main in the protocol, host and conformance code;
+#5 also conflicts in `engine/bridge/slice_job.cpp`. The supervisor must reconcile
+these features, assign unused engine/protocol versions and replace the release/pin
+sequence before release work resumes. Do not replace the existing tag or assets.
+The settings gate, unresolved MT crash, required bigbox validation and final combined
+runtime/SPEC acceptance remain holds. Codex 48 performed read-only composition checks;
+it did not merge branches or create, replace or publish any tag or release.
+
 ## Supervisor sequence after review
 
 1. Merge engine #4, then #5 using merge commits. #5 includes #4 and current main so
