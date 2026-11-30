@@ -1,0 +1,38 @@
+{
+  "tall pin": {
+    "withoutMs": 15083,
+    "withMs": 1236,
+    "checksMs": 148,
+    "issues": 3
+  },
+  "bridge": {
+    "withoutMs": 724,
+    "withMs": 616,
+    "checksMs": 23,
+    "issues": 14
+  },
+  "mushroom": {
+    "withoutMs": 30490,
+    "withMs": 20606,
+    "checksMs": 1342,
+    "issues": 14
+  },
+  "large ABS plate": {
+    "withoutMs": 3305,
+    "withMs": 2674,
+    "checksMs": 19,
+    "issues": 3
+  },
+  "thin wall": {
+    "withoutMs": 745,
+    "withMs": 988,
+    "checksMs": 10,
+    "issues": 2
+  },
+  "weak neck": {
+    "withoutMs": 13119,
+    "withMs": 22619,
+    "checksMs": 461,
+    "issues": 4
+  }
+}
