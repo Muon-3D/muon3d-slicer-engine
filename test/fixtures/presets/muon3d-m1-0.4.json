@@ -318,7 +318,7 @@
     "use_3mf": "0",
     "use_firmware_retraction": "0",
     "use_relative_e_distances": "1",
-    "version": "2.3.0.27",
+    "version": "2.3.0.28",
     "wait_for_temp_on_wipe_tower": "0",
     "wipe": [
       "0"
@@ -368,7 +368,7 @@
     "brim_ears_outer_only": "0",
     "brim_flow_ratio": "1",
     "brim_object_gap": "0.1",
-    "brim_type": "auto_brim",
+    "brim_type": "no_brim",
     "brim_use_efc_outline": "0",
     "brim_width": "5",
     "calib_flowrate_topinfill_special_order": "0",
@@ -645,7 +645,7 @@
     "skin_infill_line_width": "100%",
     "skirt_distance": "2",
     "skirt_height": "1",
-    "skirt_loops": "2",
+    "skirt_loops": "0",
     "skirt_speed": "100",
     "skirt_start_angle": "-135",
     "skirt_type": "combined",
@@ -795,7 +795,7 @@
     "tree_support_top_rate": "30%",
     "tree_support_wall_count": "0",
     "unsupported_wall_last": "0",
-    "version": "2.3.0.27",
+    "version": "2.3.0.28",
     "wall_direction": "ccw",
     "wall_distribution_count": "1",
     "wall_generator": "arachne",
@@ -1296,7 +1296,7 @@
       "textured_plate_temp_initial_layer": [
         "55"
       ],
-      "version": "2.3.0.27",
+      "version": "2.3.0.28",
       "volumetric_speed_coefficients": [
         ""
       ],

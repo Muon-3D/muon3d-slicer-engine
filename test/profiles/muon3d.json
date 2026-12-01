@@ -1,6 +1,6 @@
 {
   "vendor": "Muon3D",
-  "version": "02.03.00.27",
+  "version": "02.03.00.28",
   "presets": {
     "machine": {
       "Muon3D M1 0.2 nozzle": "2e0331e3f3b39e43daffa8bbcdbe478770d4b32a40317dee19f0ba9c8a86211f",
@@ -9,16 +9,16 @@
       "Muon3D M1 0.8 nozzle": "ac7fecb86c6a768abe377d90390d4656072c109077236e95457da92c5c930e51"
     },
     "process": {
-      "0.08mm Extra Fine @Muon3D M1": "cf3410eb5851d18e293ce6383469c08ac62a80e6830b92d402957ae28e410f94",
-      "0.12mm Fine @Muon3D M1": "49e72f887cfc06b2fccf064092a026443227032b6572fb6f6cd74eef2a75691f",
-      "0.16mm Optimal @Muon3D M1": "1f83118ba86c184d2d7ef0b9dd86f2d33414ac7de05a6811fdee89c4eff2e44b",
-      "0.20mm Standard @Muon3D M1": "8c92e98619de52a7db87b1549614b3d76f19b76d5ca225e151b8069068624050",
-      "0.24mm Draft @Muon3D M1": "319a8dd21d384caa027024507181dae955d214cbda6e80ece364a40d875103ad",
-      "0.25mm Ultra High Speed @Muon3D M1": "be407eb91f5df234e7d10d2ded380d3c5697c12e31dd49d90546a2b3d2f30adf",
-      "0.28mm Extra Draft @Muon3D M1": "fd2c186ca79f595586249f360b9606dc9b217d056c411842d0f14e5935f011cd",
-      "0.32mm Extra Draft @Muon3D M1": "8c29173198f4105f5e83a188395b7e1dea650d6a28ca508ef0dc4256f6268746",
-      "0.40mm Extra Draft @Muon3D M1": "dbb65102791d789b45e3a2695f8e3b9dbc9b24888620fe91ec3419cf2a4b94c6",
-      "0.56mm Extra Draft @Muon3D M1": "0c6195379d09aa37758ce054e22a67c20b707dd54b953a5f3939ed492c4f41b9"
+      "0.08mm Extra Fine @Muon3D M1": "66549a02b3c3d5a84c8423edd0d0833c372e525336a2e7ca77a22aff0d58f52d",
+      "0.12mm Fine @Muon3D M1": "85b35ca417c9b8680fd458a89daa1757541af1feb62dc64926d4a1768ef7d635",
+      "0.16mm Optimal @Muon3D M1": "584bb49bfb09b653bc39954847b2c232b460331406976a4b2d180b5b89943328",
+      "0.20mm Standard @Muon3D M1": "82a9f49fd7b812724f190d934765ec3616fcfa31626adc780bab2f0f86c03933",
+      "0.24mm Draft @Muon3D M1": "fbae8dc0a3ef25b0f62ff82eee14022589996e8f5b4d58e5b40ba5a4384dd4bd",
+      "0.25mm Ultra High Speed @Muon3D M1": "d0c35e2d2771fdbf1a7e31d3483cd33267a328bad2be86f61b27660642230f18",
+      "0.28mm Extra Draft @Muon3D M1": "895b10f6c3ad882389c31a6c6de6b702cd9963b27e08a5a6d6a12fe7b927c96c",
+      "0.32mm Extra Draft @Muon3D M1": "fcfc2c256d7bf5a517da75beb850a61998b6ec3839562450dd78607faee428ca",
+      "0.40mm Extra Draft @Muon3D M1": "fa52f0d8446a917abe18031862f35e999ae0b7a11caf3e728ca4ad0d7ac886d6",
+      "0.56mm Extra Draft @Muon3D M1": "5c3173bb62cc2f8b6875a520bc38b1e694bb525cdf71906291a5c8bd6f5702cb"
     },
     "filament": {
       "Generic ASA @Muon3D M1": "83ecbe91b4f0b2852604c5a1f9fa70f46fd26cbf25a5fe472b0528e4d665e054",
