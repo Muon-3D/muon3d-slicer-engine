@@ -186,7 +186,7 @@
     ],
     "machine_pause_gcode": "PAUSE",
     "machine_prepare_compensation_time": "260",
-    "machine_start_gcode": "PRINT_START EXTRUDER=[nozzle_temperature_initial_layer] BED=[bed_temperature_initial_layer_single] MATERIAL=[filament_type[initial_extruder]] MESH_MIN={adaptive_bed_mesh_min[0]},{adaptive_bed_mesh_min[1]} MESH_MAX={adaptive_bed_mesh_max[0]},{adaptive_bed_mesh_max[1]} PROBE_COUNT={bed_mesh_probe_count[0]},{bed_mesh_probe_count[1]} ALGORITHM=[bed_mesh_algo]\n\nG90               ; absolute XYZ mode\nM83               ; relative E mode\n\n; Front-right corner purge, as it was before KAN-990 (and before KAN-6145 moved it to X10-70):\n; X140-200 along the front edge, right of the no-go notch (x80.5-119.5, y0-22.6) and of the full-height zone\n; beside it (x94.5-138.5, y0-13). It runs from Y0 up\n; (it used to start at Y -1.5): the printer's Y travel now ends at -1.\nSET_VELOCITY_LIMIT ACCEL=5000   ; gentle move to the purge: at full acceleration it skipped steps;\n                                ; the slice sets its own acceleration from the first layer on\nG0 X140.0 Y0 F8000      ; move to the start of the purge\n\nSPEED_SLOW_PRE_PURGE_FOR_TPU MATERIAL=[filament_type[initial_extruder]]\n\n; --- Drop to first-layer height and prime a little\nG0 Z0.15\nG1 X144 E5 F300\n\n; --- Begin modified L-shaped wipe ---\n\n; 1) Horizontal long wipe from (144, 0) to (200, 0)\nG1 X200 Y0 E16.97 F800\n\n; 2) Vertical move up from (200, 0) to (200, 6)\nG1 Y6 E1 F800\n\n; 3) Small back move to relieve pressure\nG1 X199.5 E-0.2\n\n; 4) Vertical move down from (199.5, 6)\nG1 Y1 E0.7 F600\n\n; 5) Horizontal return wipe from (199.5, 1) back to (140, 1)\nG1 X140 E6.42 F600\n\nSPEED_NORMAL__POST_PURGE_FOR_TPU MATERIAL=[filament_type[initial_extruder]]\n\nG1 Z0.1 F800\nG1 Y2.5 F1200\n\n; --- End modified L-shaped wipe ---\n\n; Lift clear of the front notch before the first travel. The purge ends at X140 Y2.5, Z0.1, and the\n; first travel goes straight to the first object, so at that height it can cross the notch\n; (x80.5-119.5, y0-22.6, Z 0..6), so it lifts to Z7 first.\nG1 Z7 F800\n\nM400                           ; wait for all moves to finish before continuing",
+    "machine_start_gcode": "PRINT_START EXTRUDER=[nozzle_temperature_initial_layer] BED=[bed_temperature_initial_layer_single] MATERIAL=[filament_type[initial_extruder]] MESH_MIN={adaptive_bed_mesh_min[0]},{adaptive_bed_mesh_min[1]} MESH_MAX={adaptive_bed_mesh_max[0]},{adaptive_bed_mesh_max[1]} PROBE_COUNT={bed_mesh_probe_count[0]},{bed_mesh_probe_count[1]} ALGORITHM=[bed_mesh_algo]\n\n; Front-left purge and PA test (pattern 1), X1-76, Y0.1-7.3: left of the no-go notch\n; (x80.5-119.5, y0-22.6, Z0-6). The wiper and dock sit at X100 Y14.5, inside the notch.\n; 1) A fat purge: two 75 mm passes, 0.9 x 1.6 mm, 8 mm3/s, about 90 mm of filament.\n; 2) Without a stop, two PA test lanes (0.9 x 1.0 mm beads, 1 mm apart): mean 5 and\n;    mean 9 mm3/s, the flow stepping +-1 at 1.28 Hz then 5 Hz, at a constant head speed.\n; PA_TEST_BEGIN/PA_TEST_END bracket the lanes. The printer (its pa_line_test module) measures the\n; load cell against what it commanded and logs it; in shadow mode it then sets DEFAULT_PA.\n; A printer without the pa_line_test module answers \"Unknown command\" for the two lines and prints on.\n; Muon_Internal_Documentation 30-reference section 16, Q40.\nG90\nM83\nSET_VELOCITY_LIMIT ACCEL=5000\nG0 X1.0 Y0.9 F8000\nSPEED_SLOW_PRE_PURGE_FOR_TPU MATERIAL=[filament_type[initial_extruder]]\nG0 Z0.90 F600\n; --- purge: about 90 mm of filament as a fat ribbon, 2 passes ---\nG1 X76.000 E44.90118 F333\nG1 Y2.50 E0.9579 F333\nG1 X1.000 E44.90118 F333\nSPEED_NORMAL__POST_PURGE_FOR_TPU MATERIAL=[filament_type[initial_extruder]]\nPA_TEST_BEGIN PATTERN=1 MATERIAL=[filament_type[initial_extruder]]{if enable_pressure_advance[initial_extruder]} DEFAULT_PA={pressure_advance[initial_extruder]}{endif}\nG1 Z0.90 Y4.80 E0.8606 F333\nG1 X9.000 E2.99341 F333\nG1 X11.167 E0.64857 F333\nG1 X13.333 E0.97286 F333\nG1 X15.500 E0.64857 F333\nG1 X17.667 E0.97286 F333\nG1 X19.833 E0.64857 F333\nG1 X22.000 E0.97286 F333\nG1 X24.167 E0.64857 F333\nG1 X26.333 E0.97286 F333\nG1 X28.500 E0.64857 F333\nG1 X30.667 E0.97286 F333\nG1 X32.833 E0.64857 F333\nG1 X35.000 E0.97286 F333\nG1 X37.167 E0.64857 F333\nG1 X39.333 E0.97286 F333\nG1 X41.500 E0.64857 F333\nG1 X43.667 E0.97286 F333\nG1 X44.222 E0.16630 F333\nG1 X44.778 E0.24945 F333\nG1 X45.333 E0.16630 F333\nG1 X45.889 E0.24945 F333\nG1 X46.444 E0.16630 F333\nG1 X47.000 E0.24945 F333\nG1 X47.556 E0.16630 F333\nG1 X48.111 E0.24945 F333\nG1 X48.667 E0.16630 F333\nG1 X49.222 E0.24945 F333\nG1 X49.778 E0.16630 F333\nG1 X50.333 E0.24945 F333\nG1 X76.000 E9.60386 F333\nG1 Z0.90 Y6.80 E0.7484 F600\nG1 X68.000 E2.99341 F600\nG1 X64.100 E1.29715 F600\nG1 X60.200 E1.62143 F600\nG1 X56.300 E1.29715 F600\nG1 X52.400 E1.62143 F600\nG1 X48.500 E1.29715 F600\nG1 X44.600 E1.62143 F600\nG1 X40.700 E1.29715 F600\nG1 X36.800 E1.62143 F600\nG1 X32.900 E1.29715 F600\nG1 X29.000 E1.62143 F600\nG1 X25.100 E1.29715 F600\nG1 X21.200 E1.62143 F600\nG1 X20.200 E0.33260 F600\nG1 X19.200 E0.41575 F600\nG1 X18.200 E0.33260 F600\nG1 X17.200 E0.41575 F600\nG1 X16.200 E0.33260 F600\nG1 X15.200 E0.41575 F600\nG1 X14.200 E0.33260 F600\nG1 X13.200 E0.41575 F600\nG1 X12.200 E0.33260 F600\nG1 X11.200 E0.41575 F600\nG1 X10.200 E0.33260 F600\nG1 X9.200 E0.41575 F600\nG1 X1.000 E3.06825 F600\nPA_TEST_END\nG1 Z7 F800   ; clear the notch (Z 0-6) before the first travel\nM400\n",
     "machine_tool_change_time": "0",
     "machine_unload_filament_time": "0",
     "manual_filament_change": "0",
@@ -318,7 +318,7 @@
     "use_3mf": "0",
     "use_firmware_retraction": "0",
     "use_relative_e_distances": "1",
-    "version": "2.3.0.28",
+    "version": "2.3.0.29",
     "wait_for_temp_on_wipe_tower": "0",
     "wipe": [
       "0"
@@ -795,7 +795,7 @@
     "tree_support_top_rate": "30%",
     "tree_support_wall_count": "0",
     "unsupported_wall_last": "0",
-    "version": "2.3.0.28",
+    "version": "2.3.0.29",
     "wall_direction": "ccw",
     "wall_distribution_count": "1",
     "wall_generator": "arachne",
@@ -1296,7 +1296,7 @@
       "textured_plate_temp_initial_layer": [
         "55"
       ],
-      "version": "2.3.0.28",
+      "version": "2.3.0.29",
       "volumetric_speed_coefficients": [
         ""
       ],
