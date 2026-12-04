@@ -12,66 +12,66 @@
  "plates": {
   "m1-cube": {
    "st": {
-    "sha256": "46012648f122850daa5e1ec789ed16e15cbbf199b63086a6c8bb9cfebed03dc1",
-    "bytes": 322406,
+    "sha256": "3a3c8d3e86903b6312a15d2df7b31ac87974d4ef14b174640f49bbbec0844e0b",
+    "bytes": 322434,
     "layers": 100,
-    "printTimeText": "8m 46s",
-    "filamentMm": 1507.68
+    "printTimeText": "8m 40s",
+    "filamentMm": 1485.68
    },
    "mt": {
-    "sha256": "46012648f122850daa5e1ec789ed16e15cbbf199b63086a6c8bb9cfebed03dc1",
-    "bytes": 322406,
+    "sha256": "3a3c8d3e86903b6312a15d2df7b31ac87974d4ef14b174640f49bbbec0844e0b",
+    "bytes": 322434,
     "layers": 100,
-    "printTimeText": "8m 46s",
-    "filamentMm": 1507.68
+    "printTimeText": "8m 40s",
+    "filamentMm": 1485.68
    }
   },
   "m1-object-settings": {
    "st": {
-    "sha256": "76d9f3e0b47aa6d44f4129445763179466a70544a1f7be502af02e6ac749c4f2",
-    "bytes": 895269,
+    "sha256": "2b04e102fae9c51f5aed544442a972334b8724a1c18b8a56e7965a158df1bfba",
+    "bytes": 895286,
     "layers": 199,
-    "printTimeText": "20m 26s",
-    "filamentMm": 3228.07
+    "printTimeText": "20m 20s",
+    "filamentMm": 3206.06
    },
    "mt": {
-    "sha256": "76d9f3e0b47aa6d44f4129445763179466a70544a1f7be502af02e6ac749c4f2",
-    "bytes": 895269,
+    "sha256": "2b04e102fae9c51f5aed544442a972334b8724a1c18b8a56e7965a158df1bfba",
+    "bytes": 895286,
     "layers": 199,
-    "printTimeText": "20m 26s",
-    "filamentMm": 3228.07
+    "printTimeText": "20m 20s",
+    "filamentMm": 3206.06
    }
   },
   "m1-two-cubes": {
    "st": {
-    "sha256": "252a521835a0ff4a9ff65446d7335d37ea2a250a5334bfb8ca90234195a53398",
-    "bytes": 392398,
+    "sha256": "fccc0d9aab17af8af8d1d6000c7400be089e24924ebbe1fda9cf80128fbb2ded",
+    "bytes": 392417,
     "layers": 75,
-    "printTimeText": "8m 3s",
-    "filamentMm": 1508.22
+    "printTimeText": "7m 57s",
+    "filamentMm": 1486.21
    },
    "mt": {
-    "sha256": "252a521835a0ff4a9ff65446d7335d37ea2a250a5334bfb8ca90234195a53398",
-    "bytes": 392398,
+    "sha256": "fccc0d9aab17af8af8d1d6000c7400be089e24924ebbe1fda9cf80128fbb2ded",
+    "bytes": 392417,
     "layers": 75,
-    "printTimeText": "8m 3s",
-    "filamentMm": 1508.22
+    "printTimeText": "7m 57s",
+    "filamentMm": 1486.21
    }
   },
   "m1-cylinder-arcs": {
    "st": {
-    "sha256": "75ce0adb876adca956975b46cea184ccd8e1cc93a6dfc757467e66834012711e",
-    "bytes": 609908,
+    "sha256": "6476304629ef6a5f7b5a5f4bf52d60293a141d9bd11c198900906c570cba8a83",
+    "bytes": 609927,
     "layers": 50,
-    "printTimeText": "5m 43s",
-    "filamentMm": 1308.69
+    "printTimeText": "5m 37s",
+    "filamentMm": 1286.68
    },
    "mt": {
-    "sha256": "75ce0adb876adca956975b46cea184ccd8e1cc93a6dfc757467e66834012711e",
-    "bytes": 609908,
+    "sha256": "6476304629ef6a5f7b5a5f4bf52d60293a141d9bd11c198900906c570cba8a83",
+    "bytes": 609927,
     "layers": 50,
-    "printTimeText": "5m 43s",
-    "filamentMm": 1308.69
+    "printTimeText": "5m 37s",
+    "filamentMm": 1286.68
    }
   },
   "x1c-box": {
@@ -100,66 +100,66 @@
   "plates": {
    "m1-t-blockers-tree": {
     "st": {
-     "sha256": "d7f0fb5c43d958265be5a69b327f660d811766eb7aa79cdfa379442aff12697f",
-     "bytes": 288466,
+     "sha256": "84d1b13546d76b1f84d84c8bd3f2c04c205237ab374619dbef0c5596acdad020",
+     "bytes": 288493,
      "layers": 75,
-     "printTimeText": "10m 13s",
-     "filamentMm": 1446.3
+     "printTimeText": "10m 7s",
+     "filamentMm": 1424.29
     },
     "mt": {
-     "sha256": "d7f0fb5c43d958265be5a69b327f660d811766eb7aa79cdfa379442aff12697f",
-     "bytes": 288466,
+     "sha256": "84d1b13546d76b1f84d84c8bd3f2c04c205237ab374619dbef0c5596acdad020",
+     "bytes": 288493,
      "layers": 75,
-     "printTimeText": "10m 13s",
-     "filamentMm": 1446.3
+     "printTimeText": "10m 7s",
+     "filamentMm": 1424.29
     }
    },
    "m1-t-enforcers-normal": {
     "st": {
-     "sha256": "71c093375be9d22c5a329d60c694f9197a1d8b2b37199e31c65c172e649a771c",
-     "bytes": 345935,
+     "sha256": "22923453ee6ff6cabd414859986fee1f316fdcdf7e0491a1b0f55fc7915e2ab8",
+     "bytes": 345928,
      "layers": 99,
-     "printTimeText": "11m 10s",
-     "filamentMm": 1807.77
+     "printTimeText": "11m 4s",
+     "filamentMm": 1785.76
     },
     "mt": {
-     "sha256": "71c093375be9d22c5a329d60c694f9197a1d8b2b37199e31c65c172e649a771c",
-     "bytes": 345935,
+     "sha256": "22923453ee6ff6cabd414859986fee1f316fdcdf7e0491a1b0f55fc7915e2ab8",
+     "bytes": 345928,
      "layers": 99,
-     "printTimeText": "11m 10s",
-     "filamentMm": 1807.77
+     "printTimeText": "11m 4s",
+     "filamentMm": 1785.76
     }
    },
    "m1-t-enforcers-tree": {
     "st": {
-     "sha256": "8bcb873fe7e19f3307e259aea9296d3a831f4a973a188e504fd7721afd9c9260",
-     "bytes": 1077150,
+     "sha256": "4a16ec199fe51473779cb2041d70cad7cc03ed54ff4a2b836841d4a22ca422f6",
+     "bytes": 1077167,
      "layers": 75,
-     "printTimeText": "12m 22s",
-     "filamentMm": 1717.54
+     "printTimeText": "12m 16s",
+     "filamentMm": 1695.53
     },
     "mt": {
-     "sha256": "8bcb873fe7e19f3307e259aea9296d3a831f4a973a188e504fd7721afd9c9260",
-     "bytes": 1077150,
+     "sha256": "4a16ec199fe51473779cb2041d70cad7cc03ed54ff4a2b836841d4a22ca422f6",
+     "bytes": 1077167,
      "layers": 75,
-     "printTimeText": "12m 22s",
-     "filamentMm": 1717.54
+     "printTimeText": "12m 16s",
+     "filamentMm": 1695.53
     }
    },
    "m1-cylinder-seam": {
     "st": {
-     "sha256": "2f8f9d05f97e9f89e5b3081720758a9e41cce461dd7db7519a28245af73f0a28",
-     "bytes": 651043,
+     "sha256": "aca5c89ac8949003e1bb9856816d15ee9c3b4fcb963fc55967f677f760aa4b0a",
+     "bytes": 651062,
      "layers": 50,
-     "printTimeText": "5m 43s",
-     "filamentMm": 1308.72
+     "printTimeText": "5m 37s",
+     "filamentMm": 1286.71
     },
     "mt": {
-     "sha256": "2f8f9d05f97e9f89e5b3081720758a9e41cce461dd7db7519a28245af73f0a28",
-     "bytes": 651043,
+     "sha256": "aca5c89ac8949003e1bb9856816d15ee9c3b4fcb963fc55967f677f760aa4b0a",
+     "bytes": 651062,
      "layers": 50,
-     "printTimeText": "5m 43s",
-     "filamentMm": 1308.72
+     "printTimeText": "5m 37s",
+     "filamentMm": 1286.71
     }
    }
   }
@@ -173,50 +173,50 @@
   "plates": {
    "m1-t-far-block-tree": {
     "st": {
-     "sha256": "629b5fa8aeb4dc55da8aa8b72620c60dd21d69e9d5795fc3cb8436c9466d327e",
-     "bytes": 3965111,
+     "sha256": "fc846ab5716771a08e849f720162dc93a2c52de71f209ca761285d9e6f0c9620",
+     "bytes": 3965139,
      "layers": 220,
-     "printTimeText": "29m 14s",
-     "filamentMm": 3712.58
+     "printTimeText": "29m 8s",
+     "filamentMm": 3690.57
     },
     "mt": {
-     "sha256": "629b5fa8aeb4dc55da8aa8b72620c60dd21d69e9d5795fc3cb8436c9466d327e",
-     "bytes": 3965111,
+     "sha256": "fc846ab5716771a08e849f720162dc93a2c52de71f209ca761285d9e6f0c9620",
+     "bytes": 3965139,
      "layers": 220,
-     "printTimeText": "29m 14s",
-     "filamentMm": 3712.58
+     "printTimeText": "29m 8s",
+     "filamentMm": 3690.57
     }
    },
    "m1-two-t-normal": {
     "st": {
-     "sha256": "98a7634ee71b7a133c8ed9b0ad4c25368231b16ea5d9ed9a566aa59e60e0144c",
-     "bytes": 1258553,
+     "sha256": "8d23e6f17f356e0fc2a35cd968ced6d68a04418a3989d7486f852c02ea6621a4",
+     "bytes": 1258572,
      "layers": 342,
-     "printTimeText": "39m 30s",
-     "filamentMm": 8182.46
+     "printTimeText": "39m 24s",
+     "filamentMm": 8160.45
     },
     "mt": {
-     "sha256": "98a7634ee71b7a133c8ed9b0ad4c25368231b16ea5d9ed9a566aa59e60e0144c",
-     "bytes": 1258553,
+     "sha256": "8d23e6f17f356e0fc2a35cd968ced6d68a04418a3989d7486f852c02ea6621a4",
+     "bytes": 1258572,
      "layers": 342,
-     "printTimeText": "39m 30s",
-     "filamentMm": 8182.46
+     "printTimeText": "39m 24s",
+     "filamentMm": 8160.45
     }
    },
    "m1-t-block-tree-hybrid": {
     "st": {
-     "sha256": "8622162beec71e63f18057d47c157cd7e6576e609f459f92e387ef4bfe59776b",
-     "bytes": 738184,
+     "sha256": "f5a3132b1c874bd3145ffa05c151e4cb74b349d94a3c5ced82d3fa203dc50043",
+     "bytes": 738190,
      "layers": 342,
-     "printTimeText": "22m 44s",
-     "filamentMm": 3948.39
+     "printTimeText": "22m 38s",
+     "filamentMm": 3926.38
     },
     "mt": {
-     "sha256": "8622162beec71e63f18057d47c157cd7e6576e609f459f92e387ef4bfe59776b",
-     "bytes": 738184,
+     "sha256": "f5a3132b1c874bd3145ffa05c151e4cb74b349d94a3c5ced82d3fa203dc50043",
+     "bytes": 738190,
      "layers": 342,
-     "printTimeText": "22m 44s",
-     "filamentMm": 3948.39
+     "printTimeText": "22m 38s",
+     "filamentMm": 3926.38
     }
    }
   }
