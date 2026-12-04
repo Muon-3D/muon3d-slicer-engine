@@ -1,12 +1,12 @@
 {
   "vendor": "Muon3D",
-  "version": "02.03.00.28",
+  "version": "02.03.00.30",
   "presets": {
     "machine": {
-      "Muon3D M1 0.2 nozzle": "2e0331e3f3b39e43daffa8bbcdbe478770d4b32a40317dee19f0ba9c8a86211f",
-      "Muon3D M1 0.4 nozzle": "bff5a0089dbaa10e89b22c015478bc9b66f253a6bd0103781d24208a12a90779",
-      "Muon3D M1 0.6 nozzle": "e2504db4b29e459e838b30b46605df4d17d109a00f75a086198b1395fb25d2cc",
-      "Muon3D M1 0.8 nozzle": "ac7fecb86c6a768abe377d90390d4656072c109077236e95457da92c5c930e51"
+      "Muon3D M1 0.2 nozzle": "66ecb5f6d2ae77a438eb330cfdc75772a97a856ae56e271fdb4564c24a131bc6",
+      "Muon3D M1 0.4 nozzle": "32526032c6c2186880ddd6bf890084f28296cf55f2d95f607fbe13b35846fb14",
+      "Muon3D M1 0.6 nozzle": "2e7710f7966f517632bef137d006ef86ad64cde62344ab384063f80332102613",
+      "Muon3D M1 0.8 nozzle": "99e4c9546142338c21800ed2293339804bb5d7f3d3d62276ca03e2fa39236414"
     },
     "process": {
       "0.08mm Extra Fine @Muon3D M1": "66549a02b3c3d5a84c8423edd0d0833c372e525336a2e7ca77a22aff0d58f52d",
@@ -21,12 +21,12 @@
       "0.56mm Extra Draft @Muon3D M1": "5c3173bb62cc2f8b6875a520bc38b1e694bb525cdf71906291a5c8bd6f5702cb"
     },
     "filament": {
-      "Generic ASA @Muon3D M1": "83ecbe91b4f0b2852604c5a1f9fa70f46fd26cbf25a5fe472b0528e4d665e054",
-      "Generic PETG @Muon3D M1": "1ac83533cb5c47b32629c4f964b4d36cf919f32aa483baa1d8a6c83278d52ce6",
-      "Generic PLA @Muon3D M1": "d047f5e5f51331529c3d9fa5eb2b1c3af30c64ade824f1bc342cbdd2cf70e285",
-      "Generic PLA High Speed @Muon3D M1": "08ba7a54631a7ba0eaa0b83a83ea7bbc39282eae492f692bf6bdc87dc7c9a197",
-      "Generic PLA Matte @Muon3D M1": "4cd67fcb123b95b0bdafb42150b090d2888f1b0999811ce077bb76e8c6239df1",
-      "Generic PLA Silk @Muon3D M1": "988dc0f31204f5497e4656d7683407c9c20470100f6fa8a3f075f6249f21beec",
+      "Generic ASA @Muon3D M1": "89294c3f639e932da38300184e3129429f2fad12d862e983c24af977d505d873",
+      "Generic PETG @Muon3D M1": "141f6ebc907c4a329a2e7ed6fdb2e8cc26fd8252a650646878743651512f45f6",
+      "Generic PLA @Muon3D M1": "b6b4dfa1982465fa09701b721746f190df5b81f74e8ba7aa18bc41956ee1ec0e",
+      "Generic PLA High Speed @Muon3D M1": "63f323e2e19444930e2d10c8a9a0915505f3d80eade98f46103f9d8b49fc5c5e",
+      "Generic PLA Matte @Muon3D M1": "74ddd635fa04197d978a62c8c529e326ed7d09a4a3d74c0b33efd9231c4df46b",
+      "Generic PLA Silk @Muon3D M1": "3395ce25f827807335bfec83dfbf6f68965a1c0bae97e2bf03f5e903bb92591c",
       "Generic TPU @Muon3D M1": "e3779b8fd4042c49b29ace955dfb625dcf5fc060fcafd2958b46dea18eba47a6",
       "Polyflex TPU90 @Muon3D M1": "acdb076fc0a399833d880e8bfc0aa01defb8e9d10711d7daf2cdcca3a682d141"
     }
