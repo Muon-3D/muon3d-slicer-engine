@@ -3,10 +3,10 @@
   "version": "02.03.00.29",
   "presets": {
     "machine": {
-      "Muon3D M1 0.2 nozzle": "5b62808390f942733da7d64e57347741ac969c5dd53de2f116612f5c7d6af213",
-      "Muon3D M1 0.4 nozzle": "7ca99497204661cb33935028bdfa073519dafded4f318c18a0a2fd1671b01f31",
-      "Muon3D M1 0.6 nozzle": "1398ad3eab8569548b8243cd16ca43b6edc94bc20e77b6d6a77bbfdd0bd9a2a5",
-      "Muon3D M1 0.8 nozzle": "0f9e630419da995c1951872973478d4c6f8039ad25cec01a0d5cc0029ef40109"
+      "Muon3D M1 0.2 nozzle": "66ecb5f6d2ae77a438eb330cfdc75772a97a856ae56e271fdb4564c24a131bc6",
+      "Muon3D M1 0.4 nozzle": "32526032c6c2186880ddd6bf890084f28296cf55f2d95f607fbe13b35846fb14",
+      "Muon3D M1 0.6 nozzle": "2e7710f7966f517632bef137d006ef86ad64cde62344ab384063f80332102613",
+      "Muon3D M1 0.8 nozzle": "99e4c9546142338c21800ed2293339804bb5d7f3d3d62276ca03e2fa39236414"
     },
     "process": {
       "0.08mm Extra Fine @Muon3D M1": "66549a02b3c3d5a84c8423edd0d0833c372e525336a2e7ca77a22aff0d58f52d",
